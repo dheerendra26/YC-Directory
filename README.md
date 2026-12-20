@@ -35,6 +35,16 @@
 - **Styling**: Tailwind CSS
 - **Deployment**: Vercel
 
+## 📚 Documentation
+
+- [Project Overview](docs/PROJECT_OVERVIEW.md)
+- [System Architecture](docs/SYSTEM_ARCHITECTURE.md)
+- [Database Schema](docs/DATABASE_SCHEMA.md)
+- [API Documentation](docs/API_DOCUMENTATION.md)
+- [Project Setup](docs/PROJECT_SETUP.md)
+- [Deployment Guide](docs/DEPLOYMENT.md)
+- [Environment Variables](docs/ENVIRONMENT_VARIABLES.md)
+
 ## 🙏 Thanks to
 
 - JavaScript-Mastery => https://youtu.be/Zq5fmkH0T78?si=hsSPO0im2sHulLQh
